@@ -1,7 +1,7 @@
-sort data.txt | uniq -u to get the password
-As here the sort command arrange all the lines alphabetically so all the identical lines are together , and the uniq -u Used command ssh bandit8@bandit.labs.overthewire.org -p 2220 to logged into level 8
+Used command ssh bandit8@bandit.labs.overthewire.org -p 2220 to logged into level 8
 Used password got from level 7-8
-Here I use the command command  print the only line that occurred single time .
+sort data.txt | uniq -u to get the password
+As here the sort command arrange all the lines alphabetically so all the identical lines are together , and the uniq -u   print the only line that occurred single time .
 So I got the password .
 
 
