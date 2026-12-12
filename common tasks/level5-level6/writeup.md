@@ -9,3 +9,4 @@ Ran command find  - size 1033c ! – executable . As per given properties the Th
 so this command found the directory and file 
 ran command cd maybehere7 to got into the directory of the password file 
 ran commands cat .file2 to get the password.
+<img width="547" height="479" alt="image" src="https://github.com/user-attachments/assets/edb2c233-5fe7-4c52-b936-50ca7cf97a23" />
